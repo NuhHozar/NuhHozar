@@ -6,6 +6,7 @@ Welcome to my GitHub profile — an indexed archive of my **TryHackMe write-ups 
 
 - **Medium:** [nuhhozar.medium.com](https://nuhhozar.medium.com)
 - **Blog:** [nuhhozar.blogspot.com](https://nuhhozar.blogspot.com)
+- **X (Twitter):** [@kamberustte](https://x.com/kamberustte)
 - **GitHub:** [github.com/NuhHozar](https://github.com/NuhHozar)
 
 ---
